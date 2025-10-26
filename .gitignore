@@ -1,0 +1,10 @@
+.idea/
+*.pyc
+build/
+cloudfoundry_client.egg-info/
+dist/
+main/sandbox.py
+integration/sandbox.py
+integration/resources/test.properties
+.eggs/
+.venv

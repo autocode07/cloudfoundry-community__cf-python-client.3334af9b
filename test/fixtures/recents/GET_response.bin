@@ -1,0 +1,1290 @@
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0éÁüù∏»–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:45:55.221+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:50385" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"99000a1a-1bd8-40ed-7461-58aee7ab3048" response_time:0.008560299 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"ec4c20ac4c4046fc" x_b3_spanid:"ec4c20ac4c4046fc" x_b3_parentspanid:"-"
+¥·üù∏»–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ÉÍ‹ö∏»–±B°
+€{"@timestamp":"2018-11-02T08:45:55.224+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-6","level":"WARN","level_value":30000,"X-B3-TraceId":"ec4c20ac4c4046fc","X-Span-Export":"false","X-B3-SpanId":"ec4c20ac4c4046fc","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ÉÍ‹ö∏»–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0¡€à∏»–±B°
+€{"@timestamp":"2018-11-02T08:45:55.186+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-6","level":"WARN","level_value":30000,"X-B3-TraceId":"1885ca0560f323a5","X-Span-Export":"false","X-B3-SpanId":"1885ca0560f323a5","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}¡€à∏»–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ÃåÍóÀ»–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:46:00.314+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:51277" "10.110.140.29:61012" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"6a378a28-6c2b-4cb0-5e9b-fc55c14636a3" response_time:0.004425669 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"4683428eeb23b438" x_b3_spanid:"4683428eeb23b438" x_b3_parentspanid:"-"
+áÍóÀ»–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0îØË©Ô»–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:46:10.011+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:53124" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"adce09e1-5b57-48cb-4294-ba3cc49432fd" response_time:0.008230419 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"1d7e7329a6c66811" x_b3_spanid:"1d7e7329a6c66811" x_b3_parentspanid:"-"
+°©Ë©Ô»–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0∆ˆ◊£Ô»–±B°
+€{"@timestamp":"2018-11-02T08:46:10.006+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-9","level":"WARN","level_value":30000,"X-B3-TraceId":"d7e2500af9a883dc","X-Span-Export":"false","X-B3-SpanId":"d7e2500af9a883dc","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}∆ˆ◊£Ô»–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ÌŒ◊∞Ô»–±B°
+€{"@timestamp":"2018-11-02T08:46:10.034+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-2","level":"WARN","level_value":30000,"X-B3-TraceId":"d9976b59bb33f0ae","X-Span-Export":"false","X-B3-SpanId":"d9976b59bb33f0ae","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ÌŒ◊∞Ô»–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Ä—≠Ωß…–±B°
+€{"@timestamp":"2018-11-02T08:46:25.093+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-9","level":"WARN","level_value":30000,"X-B3-TraceId":"87c7e9fdb3ed4653","X-Span-Export":"false","X-B3-SpanId":"87c7e9fdb3ed4653","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Ä—≠Ωß…–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Ã∆è©ß…–±B¢
+‹{"@timestamp":"2018-11-02T08:46:25.050+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-10","level":"WARN","level_value":30000,"X-B3-TraceId":"72b7ec28893ae9fc","X-Span-Export":"false","X-B3-SpanId":"72b7ec28893ae9fc","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Ã∆è©ß…–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Òÿá„Ë…–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:46:42.612+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:59209" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"271927db-ebd0-4cd8-4422-9ba1632220b7" response_time:0.008234935 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"e5f0f697fabd3653" x_b3_spanid:"e5f0f697fabd3653" x_b3_parentspanid:"-"
+—”á„Ë…–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ò˘¢·Ë…–±B°
+€{"@timestamp":"2018-11-02T08:46:42.616+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-2","level":"WARN","level_value":30000,"X-B3-TraceId":"e5f0f697fabd3653","X-Span-Export":"false","X-B3-SpanId":"e5f0f697fabd3653","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ò˘¢·Ë…–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0¬é»ñ –±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:46:54.988+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:61403" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"f633b121-1cfa-427b-768b-edf3e6e7b627" response_time:0.008203319 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"99da5fff0c07acf4" x_b3_spanid:"99da5fff0c07acf4" x_b3_parentspanid:"-"
+Üä»ñ –±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ÇÁºﬂñ –±B°
+€{"@timestamp":"2018-11-02T08:46:54.961+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-7","level":"WARN","level_value":30000,"X-B3-TraceId":"62668510fee29bf8","X-Span-Export":"false","X-B3-SpanId":"62668510fee29bf8","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ÇÁºﬂñ –±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Ω‚ÜÓñ –±B°
+€{"@timestamp":"2018-11-02T08:46:54.991+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-5","level":"WARN","level_value":30000,"X-B3-TraceId":"99da5fff0c07acf4","X-Span-Export":"false","X-B3-SpanId":"99da5fff0c07acf4","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Ω‚ÜÓñ –±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0àƒÑÊ™ –±B«
+äds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:47:00.338+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:62373" "10.110.140.112:61002" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"43f96757-b195-48c8-7edb-9a70db04b359" response_time:0.005026999 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"b004f2fd2c6a17f6" x_b3_spanid:"b004f2fd2c6a17f6" x_b3_parentspanid:"-"
+ù¿ÑÊ™ –±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0÷∆÷ﬁŒ –±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:47:09.983+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:64102" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"4f83ba5f-2575-4bc4-78d4-d821bd95877a" response_time:0.00840306 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"14649607a13e0c19" x_b3_spanid:"14649607a13e0c19" x_b3_parentspanid:"-"
+£¿÷ﬁŒ –±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0≤ˆ·ÓŒ –±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:47:10.016+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:64108" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"cd305816-79e5-49a1-7f57-20513618d6bd" response_time:0.009316192 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"39bc1e306490703b" x_b3_spanid:"39bc1e306490703b" x_b3_parentspanid:"-"
+∆·ÓŒ –±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0˘ïè›Œ –±B°
+€{"@timestamp":"2018-11-02T08:47:09.988+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-8","level":"WARN","level_value":30000,"X-B3-TraceId":"14649607a13e0c19","X-Span-Export":"false","X-B3-SpanId":"14649607a13e0c19","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}˘ïè›Œ –±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0‰’äÏŒ –±B¢
+‹{"@timestamp":"2018-11-02T08:47:10.019+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-10","level":"WARN","level_value":30000,"X-B3-TraceId":"39bc1e306490703b","X-Span-Export":"false","X-B3-SpanId":"39bc1e306490703b","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}‰’äÏŒ –±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Ñ´™Øı –±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:47:20.356+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:49594" "10.110.140.61:61000" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"84b880f4-a729-4b19-7aad-1a3c585bcbf7" response_time:0.005166907 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"1158d6f21ceb10ef" x_b3_spanid:"1158d6f21ceb10ef" x_b3_parentspanid:"-"
+»¶™Øı –±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ÖÑ≥¯ÜÀ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:47:25.069+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:50596" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"b39d93e3-61d1-487a-71d7-b9aaabbc595f" response_time:0.008930928 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"66785c14bbaf862d" x_b3_spanid:"66785c14bbaf862d" x_b3_parentspanid:"-"
+˙ˇ≤¯ÜÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ˇ„“ÅáÀ–±B°
+€{"@timestamp":"2018-11-02T08:47:25.097+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-8","level":"WARN","level_value":30000,"X-B3-TraceId":"b131f1b8bb4fc0ba","X-Span-Export":"false","X-B3-SpanId":"b131f1b8bb4fc0ba","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ˇ„“ÅáÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0áÁ⁄ÙÜÀ–±B°
+€{"@timestamp":"2018-11-02T08:47:25.070+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-6","level":"WARN","level_value":30000,"X-B3-TraceId":"7aaf87666954a89a","X-Span-Export":"false","X-B3-SpanId":"7aaf87666954a89a","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}áÁ⁄ÙÜÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0±˘ıÈæÀ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:47:40.072+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:53497" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"df327fe9-3f02-4e5f-4b6f-29ca3b95ce44" response_time:0.007771143 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"b42850575ed4f0be" x_b3_spanid:"b42850575ed4f0be" x_b3_parentspanid:"-"
+ìÙıÈæÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Å‰ùÿæÀ–±B°
+€{"@timestamp":"2018-11-02T08:47:40.043+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-9","level":"WARN","level_value":30000,"X-B3-TraceId":"35b2193bcc1a0338","X-Span-Export":"false","X-B3-SpanId":"35b2193bcc1a0338","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Å‰ùÿæÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0„•®‹øÀ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:47:40.314+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:53572" "10.110.140.29:61012" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"e085ec9c-c972-4977-4278-245effd8f041" response_time:0.005886864 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"2b552ce4355f1b5b" x_b3_spanid:"2b552ce4355f1b5b" x_b3_parentspanid:"-"
+¢°®‹øÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ö◊¨»ˆÀ–±B¢
+‹{"@timestamp":"2018-11-02T08:47:55.042+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-10","level":"WARN","level_value":30000,"X-B3-TraceId":"1612ca16335c72db","X-Span-Export":"false","X-B3-SpanId":"1612ca16335c72db","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ö◊¨»ˆÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0¡øııÆÃ–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:48:10.161+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:59134" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"b7048fe3-fb67-48f6-5fcc-6d921eaf0c73" response_time:0.008628779 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"2ee278d7171ad832" x_b3_spanid:"2ee278d7171ad832" x_b3_parentspanid:"-"
+ﬁ≥ııÆÃ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ÄΩ”ÉØÃ–±B°
+€{"@timestamp":"2018-11-02T08:48:10.198+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-3","level":"WARN","level_value":30000,"X-B3-TraceId":"1e4a1805e256ca10","X-Span-Export":"false","X-B3-SpanId":"1e4a1805e256ca10","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ÄΩ”ÉØÃ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ÀØïÙÆÃ–±B°
+€{"@timestamp":"2018-11-02T08:48:10.166+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-7","level":"WARN","level_value":30000,"X-B3-TraceId":"2ee278d7171ad832","X-Span-Export":"false","X-B3-SpanId":"2ee278d7171ad832","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ÀØïÙÆÃ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0è≈„†ÊÃ–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:48:25.016+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:61959" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"7a69cc1f-2eea-425b-5373-f5c13c6f1cb6" response_time:0.007842408 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"c179b067e218e735" x_b3_spanid:"c179b067e218e735" x_b3_parentspanid:"-"
+˝Ω„†ÊÃ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0§ß‡¥ÊÃ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:48:25.058+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:61966" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"b3d2cde2-5178-4ae4-5eeb-d5a1f350544e" response_time:0.007866551 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"8dca788a8a26464c" x_b3_spanid:"8dca788a8a26464c" x_b3_parentspanid:"-"
+Æ†‡¥ÊÃ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ì¯ÙµÊÃ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:48:25.060+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:61974" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"207c134d-50f1-45bb-5788-bf2247bf997c" response_time:0.007985511 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"4133d6c4b39ebb2e" x_b3_spanid:"4133d6c4b39ebb2e" x_b3_parentspanid:"-"
+õÒÙµÊÃ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Î´àüÊÃ–±B°
+€{"@timestamp":"2018-11-02T08:48:25.020+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-5","level":"WARN","level_value":30000,"X-B3-TraceId":"c179b067e218e735","X-Span-Export":"false","X-B3-SpanId":"c179b067e218e735","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Î´àüÊÃ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Ç—‡≤ÊÃ–±B°
+€{"@timestamp":"2018-11-02T08:48:25.061+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-4","level":"WARN","level_value":30000,"X-B3-TraceId":"8dca788a8a26464c","X-Span-Export":"false","X-B3-SpanId":"8dca788a8a26464c","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Ç—‡≤ÊÃ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0≤ËàõûÕ–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:48:40.028+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:65384" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"054714d5-465c-43bd-6075-2ed2d2832b35" response_time:0.016348306 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"fecf4fcc0c02b687" x_b3_spanid:"fecf4fcc0c02b687" x_b3_parentspanid:"-"
+ä„àõûÕ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ˇˆ…©ûÕ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:48:40.066+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:65409" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"c26c2bcb-ff0d-45ca-4e8e-6b31e2bd2425" response_time:0.008073435 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"ab35480933685857" x_b3_spanid:"ab35480933685857" x_b3_parentspanid:"-"
+‰Ò…©ûÕ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0π–®ïûÕ–±B°
+€{"@timestamp":"2018-11-02T08:48:40.032+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-8","level":"WARN","level_value":30000,"X-B3-TraceId":"fecf4fcc0c02b687","X-Span-Export":"false","X-B3-SpanId":"fecf4fcc0c02b687","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}π–®ïûÕ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Æ÷ˇ∞üÕ–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:48:40.352+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:65467" "10.110.140.112:61002" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"67bb942e-5522-41b4-44e5-cfd333f113e8" response_time:0.005993863 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"d245a71968820c07" x_b3_spanid:"d245a71968820c07" x_b3_parentspanid:"-"
+À–ˇ∞üÕ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Ö“÷ßûÕ–±B°
+€{"@timestamp":"2018-11-02T08:48:40.070+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-6","level":"WARN","level_value":30000,"X-B3-TraceId":"ab35480933685857","X-Span-Export":"false","X-B3-SpanId":"ab35480933685857","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Ö“÷ßûÕ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ﬁ·÷’Õ–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:48:54.978+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:51923" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"ee5c155b-7f77-42e5-5d68-7aeb79f8de0a" response_time:0.009919485 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"c4b732c4f5227ce3" x_b3_spanid:"c4b732c4f5227ce3" x_b3_parentspanid:"-"
+‹›÷’Õ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0™’°Ä÷Õ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:48:55.012+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:51935" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"dcd34acc-c173-4ff8-7ff8-b0a7a6930c37" response_time:0.008037282 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"43b8b1c10bab375b" x_b3_spanid:"43b8b1c10bab375b" x_b3_parentspanid:"-"
+à—°Ä÷Õ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0¿ÊæÓ’Õ–±B°
+€{"@timestamp":"2018-11-02T08:48:54.983+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-1","level":"WARN","level_value":30000,"X-B3-TraceId":"c4b732c4f5227ce3","X-Span-Export":"false","X-B3-SpanId":"c4b732c4f5227ce3","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}¿ÊæÓ’Õ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0éÊ≈˛’Õ–±B°
+€{"@timestamp":"2018-11-02T08:48:55.016+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-8","level":"WARN","level_value":30000,"X-B3-TraceId":"43b8b1c10bab375b","X-Span-Export":"false","X-B3-SpanId":"43b8b1c10bab375b","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}éÊ≈˛’Õ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ˇà˚ﬁÈÕ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:49:00.314+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:52910" "10.110.140.61:61000" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"1fb0f4ef-a208-416f-4da4-d46365dda86d" response_time:0.005388243 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"a6d9a95f8484af52" x_b3_spanid:"a6d9a95f8484af52" x_b3_parentspanid:"-"
+áÑ˚ﬁÈÕ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0“¨…ÖéŒ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:49:10.055+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:54885" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"823b5437-fec5-48a5-72a2-8035024da840" response_time:0.008197856 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"e6f6ca507cc0730f" x_b3_spanid:"e6f6ca507cc0730f" x_b3_parentspanid:"-"
+æß…ÖéŒ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ˆöß˛çŒ–±B°
+€{"@timestamp":"2018-11-02T08:49:10.048+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-3","level":"WARN","level_value":30000,"X-B3-TraceId":"981920d40a95b640","X-Span-Export":"false","X-B3-SpanId":"981920d40a95b640","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ˆöß˛çŒ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ˆÔˆäéŒ–±B°
+€{"@timestamp":"2018-11-02T08:49:10.075+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-9","level":"WARN","level_value":30000,"X-B3-TraceId":"46bed8bd2f06ca4a","X-Span-Export":"false","X-B3-SpanId":"46bed8bd2f06ca4a","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ˆÔˆäéŒ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0∏Â•ó∆Œ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:49:25.122+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:57718" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"a2b1311f-f4c9-489c-5332-408db7410db0" response_time:0.011264505 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"9d8f012451ebcd9c" x_b3_spanid:"9d8f012451ebcd9c" x_b3_parentspanid:"-"
+Ü‡•ó∆Œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0…∆á©∆Œ–±B°
+€{"@timestamp":"2018-11-02T08:49:25.170+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-1","level":"WARN","level_value":30000,"X-B3-TraceId":"f8b31ddade4d6c43","X-Span-Export":"false","X-B3-SpanId":"f8b31ddade4d6c43","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}…∆á©∆Œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0∆„òë∆Œ–±B°
+€{"@timestamp":"2018-11-02T08:49:25.120+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-2","level":"WARN","level_value":30000,"X-B3-TraceId":"d903562da849e383","X-Span-Export":"false","X-B3-SpanId":"d903562da849e383","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}∆„òë∆Œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0´áÈ÷˝Œ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:49:40.022+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:60571" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"0c1b6520-3724-4cc0-5d42-5e1dd2400d80" response_time:0.008037603 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"c18594c785dc850c" x_b3_spanid:"c18594c785dc850c" x_b3_parentspanid:"-"
+˙ÇÈ÷˝Œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ïÂÆ◊˝Œ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:49:40.023+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:60569" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"1e341883-067a-4ab1-526f-14ab19311afa" response_time:0.008763732 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"2c3eeec32ec6d6b0" x_b3_spanid:"2c3eeec32ec6d6b0" x_b3_parentspanid:"-"
+‚‡Æ◊˝Œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ﬂ¨’∆˝Œ–±B°
+€{"@timestamp":"2018-11-02T08:49:39.996+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-5","level":"WARN","level_value":30000,"X-B3-TraceId":"bfb7833755b34927","X-Span-Export":"false","X-B3-SpanId":"bfb7833755b34927","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ﬂ¨’∆˝Œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ù¿…˛çœ–±B°
+€{"@timestamp":"2018-11-02T08:49:44.409+00:00","@version":1,"message":"Resolving eureka endpoints via configuration","logger_name":"com.netflix.discovery.shared.resolver.aws.ConfigClusterResolver","thread_name":"AsyncResolver-bootstrap-executor-0","level":"INFO","level_value":20000,"@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ù¿…˛çœ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Û¬ÈÏßœ–±B°
+€{"@timestamp":"2018-11-02T08:49:51.351+00:00","@version":1,"message":"Resolving eureka endpoints via configuration","logger_name":"com.netflix.discovery.shared.resolver.aws.ConfigClusterResolver","thread_name":"AsyncResolver-bootstrap-executor-0","level":"INFO","level_value":20000,"@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Û¬ÈÏßœ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0¯≤ﬂ‘µœ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:49:55.051+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:63157" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"5f952e01-2bcf-4a5a-6399-2c78683804ce" response_time:0.007733889 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"54dc6afd144bba10" x_b3_spanid:"54dc6afd144bba10" x_b3_parentspanid:"-"
+≈øﬁ‘µœ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0©îÉƒµœ–±B°
+€{"@timestamp":"2018-11-02T08:49:55.023+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-8","level":"WARN","level_value":30000,"X-B3-TraceId":"627bcd74a28ed011","X-Span-Export":"false","X-B3-SpanId":"627bcd74a28ed011","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}©îÉƒµœ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0áìà¢»œ–±B™
+Ìds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:50:00.035+0000] "GET /internal/connection-inventory/connections/offers/-/users/319347eb/connectors/lightify/keys/171773 HTTP/1.1" 200 0 1866 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_181)" "10.114.48.141:64066" "10.110.140.29:61012" x_forwarded_for:"10.110.140.118, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"73ab2fdb-4a41-46db-6a19-5f99ecc74336" response_time:0.017757618 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"81f5c475b5a1428c" x_b3_spanid:"2c4429ee81f9a283" x_b3_parentspanid:"dfa63b0afe67f085"
+‚åà¢»œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Ù÷ü¿—œ–±Bº
+ˇds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:50:02.492+0000] "PUT /internal/connection-inventory/connections/offers/ott/users/4a0ba01e/connectors/hue/keys/001788fffe2924b5/devices HTTP/1.1" 200 1643 2539 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_181)" "10.114.48.141:64489" "10.110.140.112:61002" x_forwarded_for:"10.110.140.77, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"9808d2d2-86ba-4836-5867-43b9c87d0c0e" response_time:0.039683668 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"7768e8ec2166ab9e" x_b3_spanid:"556cbd766d026586" x_b3_parentspanid:"22c2af468deb5fde"
+ò—ü¿—œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ÜÆäØÌœ–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:50:10.004+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:49665" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"b00afb10-8081-4c32-7b47-9068ef1505e8" response_time:0.008144095 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"3f166d252e3005c0" x_b3_spanid:"3f166d252e3005c0" x_b3_parentspanid:"-"
+ê™äØÌœ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0¯®íæÌœ–±B≈
+àds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:50:10.035+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:49667" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"789b370e-ff93-4c44-59c3-e557c19c95e6" response_time:0.00820505 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"8699a56e60cb850a" x_b3_spanid:"8699a56e60cb850a" x_b3_parentspanid:"-"
+≈ùíæÌœ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0æø⁄≠Ìœ–±B°
+€{"@timestamp":"2018-11-02T08:50:10.009+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-3","level":"WARN","level_value":30000,"X-B3-TraceId":"3f166d252e3005c0","X-Span-Export":"false","X-B3-SpanId":"3f166d252e3005c0","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}æø⁄≠Ìœ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0∞˙≈ºÌœ–±B°
+€{"@timestamp":"2018-11-02T08:50:10.040+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-2","level":"WARN","level_value":30000,"X-B3-TraceId":"8699a56e60cb850a","X-Span-Export":"false","X-B3-SpanId":"8699a56e60cb850a","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}∞˙≈ºÌœ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0’ì˘Íì––±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:50:20.333+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:51558" "10.110.140.61:61000" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"5e935443-9f7f-4516-6369-ce7428df63cb" response_time:0.005065219 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"4fb36598b1a7c64f" x_b3_spanid:"4fb36598b1a7c64f" x_b3_parentspanid:"-"
+◊è˘Íì––±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0—ﬂˆ⁄•––±B°
+€{"@timestamp":"2018-11-02T08:50:25.136+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-2","level":"WARN","level_value":30000,"X-B3-TraceId":"0090af096da0c695","X-Span-Export":"false","X-B3-SpanId":"0090af096da0c695","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}—ﬂˆ⁄•––±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0∑ÊÊ››––±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:50:40.159+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:55893" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"64438835-612b-4476-7482-54ec652432c2" response_time:0.010006151 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"787affdad88961a5" x_b3_spanid:"787affdad88961a5" x_b3_parentspanid:"-"
+©ﬂÊ››––±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0⁄Õ¬Í›––±B°
+€{"@timestamp":"2018-11-02T08:50:40.201+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-3","level":"WARN","level_value":30000,"X-B3-TraceId":"f7ce76dac2ccf9c5","X-Span-Export":"false","X-B3-SpanId":"f7ce76dac2ccf9c5","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}⁄Õ¬Í›––±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Å„∆÷›––±B°
+€{"@timestamp":"2018-11-02T08:50:40.159+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-5","level":"WARN","level_value":30000,"X-B3-TraceId":"000024d7ebeb9385","X-Span-Export":"false","X-B3-SpanId":"000024d7ebeb9385","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Å„∆÷›––±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ﬂŸ≠§ï—–±B°
+€{"@timestamp":"2018-11-02T08:50:55.086+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-8","level":"WARN","level_value":30000,"X-B3-TraceId":"7aa35203cc8e7246","X-Span-Export":"false","X-B3-SpanId":"7aa35203cc8e7246","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ﬂŸ≠§ï—–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0•›ÙÄÕ—–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:51:10.036+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:61358" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"ada4e8c9-c014-4145-714d-714e88215838" response_time:0.008251315 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"0a4ee433210e9c05" x_b3_spanid:"0a4ee433210e9c05" x_b3_parentspanid:"-"
+ÿ◊ÙÄÕ—–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0∆Ø åÕ—–±Bƒ
+áds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:51:10.060+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:61362" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"cfafd336-0706-40cb-5527-cb45ad873378" response_time:0.0087441 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"f4056270bb50a8c6" x_b3_spanid:"f4056270bb50a8c6" x_b3_parentspanid:"-"
+¯™ åÕ—–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0∫˛ﬂ¸Ã—–±B°
+€{"@timestamp":"2018-11-02T08:51:10.036+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-1","level":"WARN","level_value":30000,"X-B3-TraceId":"7c3f92735638793c","X-Span-Export":"false","X-B3-SpanId":"7c3f92735638793c","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}∫˛ﬂ¸Ã—–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0¬ÂêãÕ—–±B°
+€{"@timestamp":"2018-11-02T08:51:10.066+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-6","level":"WARN","level_value":30000,"X-B3-TraceId":"f4056270bb50a8c6","X-Span-Export":"false","X-B3-SpanId":"f4056270bb50a8c6","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}¬ÂêãÕ—–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Æ˜´Û—–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:51:20.330+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:63176" "10.110.140.29:61012" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"735d21fd-63ee-45a3-53f4-284f308977d3" response_time:0.005512678 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"a5d21595b2cbae47" x_b3_spanid:"a5d21595b2cbae47" x_b3_parentspanid:"-"
+…Ú´Û—–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Ø–ôˇÑ“–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:51:25.064+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:64145" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"09fcb0bf-1a60-4c54-5c18-1e1a313f68fc" response_time:0.009015571 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"b64a08d7a087bc2f" x_b3_spanid:"b64a08d7a087bc2f" x_b3_parentspanid:"-"
+ãÃôˇÑ“–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0—ãÛäÖ“–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:51:25.090+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:64155" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"8934280d-2193-4145-55ca-6664b7e8c51f" response_time:0.007844405 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"c680fd56b10034c8" x_b3_spanid:"c680fd56b10034c8" x_b3_parentspanid:"-"
+≤áÛäÖ“–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Ô…Ÿ˝Ñ“–±B¢
+‹{"@timestamp":"2018-11-02T08:51:25.070+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-10","level":"WARN","level_value":30000,"X-B3-TraceId":"b64a08d7a087bc2f","X-Span-Export":"false","X-B3-SpanId":"b64a08d7a087bc2f","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Ô…Ÿ˝Ñ“–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Õ±ﬁâÖ“–±B°
+€{"@timestamp":"2018-11-02T08:51:25.095+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-8","level":"WARN","level_value":30000,"X-B3-TraceId":"c680fd56b10034c8","X-Span-Export":"false","X-B3-SpanId":"c680fd56b10034c8","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Õ±ﬁâÖ“–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0–Ìì⁄º“–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:51:40.019+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:50716" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"9678b812-ffde-47b8-41ae-56fc2e1952ca" response_time:0.008628061 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"25349f6dc1e40cd0" x_b3_spanid:"25349f6dc1e40cd0" x_b3_parentspanid:"-"
+‹Èì⁄º“–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0â—âÒº“–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:51:40.068+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:50728" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"3a2b6c49-3833-4657-7e68-0b7216f5ac1e" response_time:0.008492523 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"fde3dd5354dd8c40" x_b3_spanid:"fde3dd5354dd8c40" x_b3_parentspanid:"-"
+ıÀâÒº“–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0≤ï‡Òº“–±B≈
+àds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:51:40.069+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:50730" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"aaa077c7-0690-4a15-6bf5-6b78fe7d4a90" response_time:0.00833105 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"cbfda5b21af50f71" x_b3_spanid:"cbfda5b21af50f71" x_b3_parentspanid:"-"
+ïç‡Òº“–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0í‰…ÿº“–±B°
+€{"@timestamp":"2018-11-02T08:51:40.025+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-2","level":"WARN","level_value":30000,"X-B3-TraceId":"25349f6dc1e40cd0","X-Span-Export":"false","X-B3-SpanId":"25349f6dc1e40cd0","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}í‰…ÿº“–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Î◊‡ÒΩ“–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:51:40.338+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:50796" "10.110.140.112:61002" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"49911580-4826-43b9-4ad6-da38d3b0c135" response_time:0.006992326 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"c2f43823773ba9fc" x_b3_spanid:"c2f43823773ba9fc" x_b3_parentspanid:"-"
+£—‡ÒΩ“–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0¶Ì◊º“–±B°
+€{"@timestamp":"2018-11-02T08:51:40.075+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-7","level":"WARN","level_value":30000,"X-B3-TraceId":"cbfda5b21af50f71","X-Span-Export":"false","X-B3-SpanId":"cbfda5b21af50f71","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}¶Ì◊º“–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0¢ëÔ€à”–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:52:00.428+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:54520" "10.110.140.61:61000" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"dddf698a-8f4c-4724-6ff9-a9375f8d6055" response_time:0.004869032 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"5c5ed98cb21f5d5b" x_b3_spanid:"5c5ed98cb21f5d5b" x_b3_parentspanid:"-"
+¸åÔ€à”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ö≈Ø∆ä”–±B°
+€{"@timestamp":"2018-11-02T08:52:00.924+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-4","level":"WARN","level_value":30000,"X-B3-TraceId":"32a0f61ae2a024dc","X-Span-Export":"false","X-B3-SpanId":"32a0f61ae2a024dc","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ö≈Ø∆ä”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0∑£ÔÃ¨”–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:52:10.057+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:56541" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"d625a8a0-eaf5-4ba1-6153-77285d83ed18" response_time:0.008359914 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"99b64757c2b2e947" x_b3_spanid:"99b64757c2b2e947" x_b3_parentspanid:"-"
+∏ÎÏÃ¨”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0êπï…¨”–±B°
+€{"@timestamp":"2018-11-02T08:52:10.057+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-8","level":"WARN","level_value":30000,"X-B3-TraceId":"f5c2fe1ea044d89c","X-Span-Export":"false","X-B3-SpanId":"f5c2fe1ea044d89c","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}êπï…¨”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Ûâ∏È“”–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:52:20.321+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:58287" "10.110.140.29:61012" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"4a1d2d03-7725-4aaa-72df-03999d5582f5" response_time:0.004440813 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"a574af46949c3879" x_b3_spanid:"a574af46949c3879" x_b3_parentspanid:"-"
+µÖ∏È“”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0∞ôÌÀ‰”–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:52:25.087+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:59207" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"04da63bc-9d49-4d87-549e-bfb14382c716" response_time:0.007981166 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"0e2a9ed95d8e8a2c" x_b3_spanid:"0e2a9ed95d8e8a2c" x_b3_parentspanid:"-"
+ÚîÌÀ‰”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ÊëÍƒ‰”–±B°
+€{"@timestamp":"2018-11-02T08:52:25.080+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-6","level":"WARN","level_value":30000,"X-B3-TraceId":"969a2da0379c02d8","X-Span-Export":"false","X-B3-SpanId":"969a2da0379c02d8","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ÊëÍƒ‰”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0øƒ–—‰”–±B¢
+‹{"@timestamp":"2018-11-02T08:52:25.107+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-10","level":"WARN","level_value":30000,"X-B3-TraceId":"bb018d40c63a6568","X-Span-Export":"false","X-B3-SpanId":"bb018d40c63a6568","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}øƒ–—‰”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0áÜ œú‘–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:52:40.127+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:62428" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"55514928-94fa-462b-701e-84870af99480" response_time:0.008224031 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"66b8e22316aa810a" x_b3_spanid:"66b8e22316aa810a" x_b3_parentspanid:"-"
+ Å œú‘–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0˝˘¥‡ú‘–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:52:40.162+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:62440" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"64735fa1-368a-4722-5191-cbff047e0618" response_time:0.008765378 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"0ccc17708c72090d" x_b3_spanid:"0ccc17708c72090d" x_b3_parentspanid:"-"
+®ı¥‡ú‘–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ê∂òŒú‘–±B°
+€{"@timestamp":"2018-11-02T08:52:40.132+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-9","level":"WARN","level_value":30000,"X-B3-TraceId":"66b8e22316aa810a","X-Span-Export":"false","X-B3-SpanId":"66b8e22316aa810a","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ê∂òŒú‘–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ìØ∏ﬂú‘–±B°
+€{"@timestamp":"2018-11-02T08:52:40.169+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-8","level":"WARN","level_value":30000,"X-B3-TraceId":"0ccc17708c72090d","X-Span-Export":"false","X-B3-SpanId":"0ccc17708c72090d","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ìØ∏ﬂú‘–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0†˝¢Æ‘‘–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:52:55.090+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:65133" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"b2ce1b7c-a212-4a60-6a4f-6fa266afcb68" response_time:0.007665897 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"06db7a85f00488b0" x_b3_spanid:"06db7a85f00488b0" x_b3_parentspanid:"-"
+Æ¯¢Æ‘‘–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR21jcfrrouterz$f7e77014-9f14-4d68-8e02-4ad926576f8bÇ10.110.140.16
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0√ƒÑ≠‘‘–±B¢
+‹{"@timestamp":"2018-11-02T08:52:55.095+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-10","level":"WARN","level_value":30000,"X-B3-TraceId":"06db7a85f00488b0","X-Span-Export":"false","X-B3-SpanId":"06db7a85f00488b0","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"a8e37e85-6f5a-4a63-7277-9865","@cf_instance_index":"0","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}√ƒÑ≠‘‘–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB20jcfr
+diego_cellz$dbba7e98-e3ee-43b9-b3b7-4dbea9230190Ç10.110.140.112ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0†âÑº‘‘–±B°
+€{"@timestamp":"2018-11-02T08:52:55.127+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-2","level":"WARN","level_value":30000,"X-B3-TraceId":"e424c36e31a8704b","X-Span-Export":"false","X-B3-SpanId":"e424c36e31a8704b","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}†âÑº‘‘–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0È≠ÂßÔ»–±B°
+€{"@timestamp":"2018-11-02T08:46:10.015+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-2","level":"WARN","level_value":30000,"X-B3-TraceId":"1d7e7329a6c66811","X-Span-Export":"false","X-B3-SpanId":"1d7e7329a6c66811","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}È≠ÂßÔ»–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ÎÂØ⁄ï…–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:46:20.317+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:50318" "10.110.140.61:61000" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"acff1941-9084-4753-4666-a0d52f8f3ca2" response_time:0.005223464 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"4a1b0d79f7e7d370" x_b3_spanid:"4a1b0d79f7e7d370" x_b3_parentspanid:"-"
+ü·Ø⁄ï…–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ı—ª´ß…–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:46:25.045+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:51233" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"883faba8-1ee4-4593-7cdb-869ad51d2db9" response_time:0.010084044 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"72b7ec28893ae9fc" x_b3_spanid:"72b7ec28893ae9fc" x_b3_parentspanid:"-"
+÷Ãª´ß…–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0˙Øˆæß…–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:46:25.087+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:51239" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"3bc7789d-07eb-4118-7ad0-b659e4f6bf19" response_time:0.008773325 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"407fcb86f07b86f4" x_b3_spanid:"407fcb86f07b86f4" x_b3_parentspanid:"-"
+æ™ˆæß…–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0≥≥≠øß…–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:46:25.089+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:51241" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"9e4e0400-1509-41b6-69de-42013cbfb052" response_time:0.008176893 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"87c7e9fdb3ed4653" x_b3_spanid:"87c7e9fdb3ed4653" x_b3_parentspanid:"-"
+ïÆ≠øß…–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0π©˝ºß…–±B°
+€{"@timestamp":"2018-11-02T08:46:25.092+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-3","level":"WARN","level_value":30000,"X-B3-TraceId":"407fcb86f07b86f4","X-Span-Export":"false","X-B3-SpanId":"407fcb86f07b86f4","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}π©˝ºß…–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ÍØ⁄õ‡…–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:46:40.318+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:54190" "10.110.140.29:61012" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"31f234bd-a9c9-4b2f-7a08-49b6ad94bd5f" response_time:0.005337972 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"e746b0f3655841ae" x_b3_spanid:"e746b0f3655841ae" x_b3_parentspanid:"-"
+Ñ∑Ÿõ‡…–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0¿ì∫˚Ë…–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:46:42.662+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:54658" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"a8af46ab-e39d-4a47-5d0c-f81e2427e8e6" response_time:0.009443408 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"7649c0aa6ad301ad" x_b3_spanid:"7649c0aa6ad301ad" x_b3_parentspanid:"-"
+Ùå∫˚Ë…–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0¯ˆÃ˝Ë…–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:46:42.668+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:54660" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"40f704b2-cf85-41e5-4005-d3d070357540" response_time:0.008340802 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"cb76481a611aaaf4" x_b3_spanid:"cb76481a611aaaf4" x_b3_parentspanid:"-"
+ÕÒÃ˝Ë…–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0⁄≈ë˘Ë…–±B°
+€{"@timestamp":"2018-11-02T08:46:42.667+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-6","level":"WARN","level_value":30000,"X-B3-TraceId":"7649c0aa6ad301ad","X-Span-Export":"false","X-B3-SpanId":"7649c0aa6ad301ad","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}⁄≈ë˘Ë…–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0˙Ò»˚Ë…–±B°
+€{"@timestamp":"2018-11-02T08:46:42.672+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-3","level":"WARN","level_value":30000,"X-B3-TraceId":"cb76481a611aaaf4","X-Span-Export":"false","X-B3-SpanId":"cb76481a611aaaf4","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}˙Ò»˚Ë…–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0¢ªﬂ‡ñ –±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:46:54.956+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:56840" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"d6ee0478-d778-40dd-74f1-e09d1e79d144" response_time:0.007685421 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"62668510fee29bf8" x_b3_spanid:"62668510fee29bf8" x_b3_parentspanid:"-"
+´∑ﬂ‡ñ –±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0˚›∏ñ –±B≈
+àds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:46:54.988+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:56848" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"a3869a8d-3eac-42ab-79a9-17d5cf9ccc4a" response_time:0.00853696 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"8f4ca3ffac068ab7" x_b3_spanid:"8f4ca3ffac068ab7" x_b3_parentspanid:"-"
+∫Ÿ∏ñ –±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Öµ”Óñ –±B°
+€{"@timestamp":"2018-11-02T08:46:54.992+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-8","level":"WARN","level_value":30000,"X-B3-TraceId":"8f4ca3ffac068ab7","X-Span-Export":"false","X-B3-SpanId":"8f4ca3ffac068ab7","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Öµ”Óñ –±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ÕóÍÍŒ –±B≈
+àds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:47:10.009+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:59549" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"afdd0d1e-309f-423f-46dc-ccb8952c2f2e" response_time:0.00786454 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"f9e6dfc5921b8b6c" x_b3_spanid:"f9e6dfc5921b8b6c" x_b3_parentspanid:"-"
+›ëÍÍŒ –±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ˇ∫∑ÈŒ –±B¢
+‹{"@timestamp":"2018-11-02T08:47:10.014+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-10","level":"WARN","level_value":30000,"X-B3-TraceId":"f9e6dfc5921b8b6c","X-Span-Export":"false","X-B3-SpanId":"f9e6dfc5921b8b6c","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ˇ∫∑ÈŒ –±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0∂Ø˛ıÜÀ–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:47:25.065+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:62423" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"b947b655-973c-4c1d-64e7-a2d02e8e4c83" response_time:0.007701807 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"7aaf87666954a89a" x_b3_spanid:"7aaf87666954a89a" x_b3_parentspanid:"-"
+£©˛ıÜÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ˆë—ÉáÀ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:47:25.093+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:62431" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"0f5ba802-a385-4870-5351-d92bc5a69f44" response_time:0.008259397 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"b131f1b8bb4fc0ba" x_b3_spanid:"b131f1b8bb4fc0ba" x_b3_parentspanid:"-"
+ãç—ÉáÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ì◊’ˆÜÀ–±B°
+€{"@timestamp":"2018-11-02T08:47:25.074+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-9","level":"WARN","level_value":30000,"X-B3-TraceId":"66785c14bbaf862d","X-Span-Export":"false","X-B3-SpanId":"66785c14bbaf862d","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ì◊’ˆÜÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0øñËŸæÀ–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:47:40.038+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:65316" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"5e46cc67-dcf8-4f4f-7cfd-cf26e1b4b956" response_time:0.008470217 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"35b2193bcc1a0338" x_b3_spanid:"35b2193bcc1a0338" x_b3_parentspanid:"-"
+èëËŸæÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0èûê„æÀ–±B≈
+àds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:47:40.056+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:65318" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"44de6d4e-7538-4501-59c3-2bc3e07cbe40" response_time:0.00971997 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"b8604c3c122f5bc5" x_b3_spanid:"b8604c3c122f5bc5" x_b3_parentspanid:"-"
+ôíê„æÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0˚˝ÌÁæÀ–±B°
+€{"@timestamp":"2018-11-02T08:47:40.075+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-7","level":"WARN","level_value":30000,"X-B3-TraceId":"b42850575ed4f0be","X-Span-Export":"false","X-B3-SpanId":"b42850575ed4f0be","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}˚˝ÌÁæÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0áº†·æÀ–±B°
+€{"@timestamp":"2018-11-02T08:47:40.062+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-3","level":"WARN","level_value":30000,"X-B3-TraceId":"b8604c3c122f5bc5","X-Span-Export":"false","X-B3-SpanId":"b8604c3c122f5bc5","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}áº†·æÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Ìˆ‰…ˆÀ–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:47:55.036+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:51677" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"351f93c0-fd85-449b-616a-7b8d5a65f780" response_time:0.008715449 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"1612ca16335c72db" x_b3_spanid:"1612ca16335c72db" x_b3_parentspanid:"-"
+§‰…ˆÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0¢õÿÀˆÀ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:47:55.036+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:51675" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"dea73233-c98c-402a-5ff8-5877f5856ab9" response_time:0.013192416 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"4d2ef91ca8fba0cb" x_b3_spanid:"4d2ef91ca8fba0cb" x_b3_parentspanid:"-"
+‰ñÿÀˆÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0≤äÉ◊ˆÀ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:47:55.065+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:51689" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"77d5170b-a745-46a0-530f-5e26c7812b3e" response_time:0.007961135 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"9a90c1faa0c999ac" x_b3_spanid:"9a90c1faa0c999ac" x_b3_parentspanid:"-"
+ˆÑÉ◊ˆÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0º≠§’ˆÀ–±B°
+€{"@timestamp":"2018-11-02T08:47:55.069+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-9","level":"WARN","level_value":30000,"X-B3-TraceId":"9a90c1faa0c999ac","X-Span-Export":"false","X-B3-SpanId":"9a90c1faa0c999ac","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}º≠§’ˆÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Òü …ˆÀ–±B°
+€{"@timestamp":"2018-11-02T08:47:55.044+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-5","level":"WARN","level_value":30000,"X-B3-TraceId":"4d2ef91ca8fba0cb","X-Span-Export":"false","X-B3-SpanId":"4d2ef91ca8fba0cb","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Òü …ˆÀ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0˜õµúäÃ–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:48:00.315+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:52658" "10.110.140.112:61002" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"af4fb49b-3891-4197-7032-65caa41be24c" response_time:0.003653291 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"baf1abf00c4c7e17" x_b3_spanid:"baf1abf00c4c7e17" x_b3_parentspanid:"-"
+åîµúäÃ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ÂŒ≤˙ÆÃ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:48:10.170+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:54579" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"f7dcc691-69cc-4eb5-6af6-4c1e384def1a" response_time:0.008533903 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"4dc13b081c2784e5" x_b3_spanid:"4dc13b081c2784e5" x_b3_parentspanid:"-"
+å…≤˙ÆÃ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0á‰ÆÖØÃ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:48:10.194+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:54587" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"2d4aecba-3025-44f2-7996-3ff4ce18b930" response_time:0.008180695 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"1e4a1805e256ca10" x_b3_spanid:"1e4a1805e256ca10" x_b3_parentspanid:"-"
+‹ﬁÆÖØÃ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0î»„¯ÆÃ–±B°
+€{"@timestamp":"2018-11-02T08:48:10.176+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-8","level":"WARN","level_value":30000,"X-B3-TraceId":"4dc13b081c2784e5","X-Span-Export":"false","X-B3-SpanId":"4dc13b081c2784e5","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}î»„¯ÆÃ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0§≥á„‘Ã–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:48:20.326+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:56501" "10.110.140.61:61000" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"e91014d2-6226-439e-75ff-366c4aaefc15" response_time:0.005201485 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"ce1e29ed0b571af7" x_b3_spanid:"ce1e29ed0b571af7" x_b3_parentspanid:"-"
+µ´á„‘Ã–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0˘Ñî¥ÊÃ–±B°
+€{"@timestamp":"2018-11-02T08:48:25.064+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-7","level":"WARN","level_value":30000,"X-B3-TraceId":"4133d6c4b39ebb2e","X-Span-Export":"false","X-B3-SpanId":"4133d6c4b39ebb2e","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}˘Ñî¥ÊÃ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0≈ﬂÑòûÕ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:48:40.029+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:60834" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"c934ebf7-0001-44da-7b03-b52cb758f3f1" response_time:0.008657591 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"0b4a5cd3ed8d29bb" x_b3_spanid:"0b4a5cd3ed8d29bb" x_b3_parentspanid:"-"
+Ê⁄ÑòûÕ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ì–¶ñûÕ–±B°
+€{"@timestamp":"2018-11-02T08:48:40.034+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-1","level":"WARN","level_value":30000,"X-B3-TraceId":"0b4a5cd3ed8d29bb","X-Span-Export":"false","X-B3-SpanId":"0b4a5cd3ed8d29bb","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ì–¶ñûÕ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ØƒÁ˙’Õ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:48:54.999+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:63756" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"2c9a55da-ae5a-4ece-6627-fabe611d49c5" response_time:0.009878678 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"3b63e9d469612df2" x_b3_spanid:"3b63e9d469612df2" x_b3_parentspanid:"-"
+∞øÁ˙’Õ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0∂¸”¯’Õ–±B°
+€{"@timestamp":"2018-11-02T08:48:55.004+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-9","level":"WARN","level_value":30000,"X-B3-TraceId":"3b63e9d469612df2","X-Span-Export":"false","X-B3-SpanId":"3b63e9d469612df2","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}∂¸”¯’Õ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0 ¡ËˇçŒ–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:49:10.044+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:50327" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"9b3846ae-2cc6-4c42-4c41-6ac2c7687bb4" response_time:0.008047295 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"981920d40a95b640" x_b3_spanid:"981920d40a95b640" x_b3_parentspanid:"-"
+˙ºËˇçŒ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0¡ÑÁåéŒ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:49:10.070+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:50336" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"049f248b-7be5-4a72-6447-292f9cc0c1eb" response_time:0.008616085 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"46bed8bd2f06ca4a" x_b3_spanid:"46bed8bd2f06ca4a" x_b3_parentspanid:"-"
+ê˛ÊåéŒ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0áˆÊÉéŒ–±B°
+€{"@timestamp":"2018-11-02T08:49:10.060+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-3","level":"WARN","level_value":30000,"X-B3-TraceId":"e6f6ca507cc0730f","X-Span-Export":"false","X-B3-SpanId":"e6f6ca507cc0730f","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}áˆÊÉéŒ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0’≤õ†¥Œ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:49:20.315+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:52200" "10.110.140.29:61012" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"e739dd16-9786-411b-6d25-6e3bd6860141" response_time:0.005031525 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"865c746fd16802db" x_b3_spanid:"865c746fd16802db" x_b3_parentspanid:"-"
+–¨õ†¥Œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ùßÓí∆Œ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:49:25.116+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:53159" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"9c26f56c-f825-47d8-7703-695f8effe659" response_time:0.00813954 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"d903562da849e383" x_b3_spanid:"d903562da849e383" x_b3_parentspanid:"-"
+◊îÓí∆Œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ºﬁÎ™∆Œ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:49:25.166+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:53181" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"431cb95c-bc4b-4167-6826-b2a0175be894" response_time:0.008183978 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"f8b31ddade4d6c43" x_b3_spanid:"f8b31ddade4d6c43" x_b3_parentspanid:"-"
+Ç⁄Î™∆Œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0∫¥Éï∆Œ–±B°
+€{"@timestamp":"2018-11-02T08:49:25.128+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-5","level":"WARN","level_value":30000,"X-B3-TraceId":"9d8f012451ebcd9c","X-Span-Export":"false","X-B3-SpanId":"9d8f012451ebcd9c","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}∫¥Éï∆Œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0âá»˝Œ–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:49:39.992+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:56011" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"ec6a7c20-4aef-4a30-4335-6f711bd422ef" response_time:0.007865623 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"bfb7833755b34927" x_b3_spanid:"bfb7833755b34927" x_b3_parentspanid:"-"
+äÉá»˝Œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0‹œÎÂ˛Œ–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:49:40.324+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:56075" "10.110.140.112:61002" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"fea914dc-9d2b-40ec-407a-04c32f9c4bd4" response_time:0.005974296 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"b0694f82fe781658" x_b3_spanid:"b0694f82fe781658" x_b3_parentspanid:"-"
+ÏÀÎÂ˛Œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Ã»ö’˝Œ–±B°
+€{"@timestamp":"2018-11-02T08:49:40.027+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-5","level":"WARN","level_value":30000,"X-B3-TraceId":"c18594c785dc850c","X-Span-Export":"false","X-B3-SpanId":"c18594c785dc850c","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Ã»ö’˝Œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0‡˘«’˝Œ–±B°
+€{"@timestamp":"2018-11-02T08:49:40.028+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-8","level":"WARN","level_value":30000,"X-B3-TraceId":"2c3eeec32ec6d6b0","X-Span-Export":"false","X-B3-SpanId":"2c3eeec32ec6d6b0","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}‡˘«’˝Œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Ë◊Ä≤âœ–±B°
+€{"@timestamp":"2018-11-02T08:49:43.174+00:00","@version":1,"message":"Resolving eureka endpoints via configuration","logger_name":"com.netflix.discovery.shared.resolver.aws.ConfigClusterResolver","thread_name":"AsyncResolver-bootstrap-executor-0","level":"INFO","level_value":20000,"@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Ë◊Ä≤âœ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Íßø≈µœ–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:49:55.018+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:58592" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"0e3bafe9-3b48-4636-7a8c-20f55cdd5df8" response_time:0.008318991 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"627bcd74a28ed011" x_b3_spanid:"627bcd74a28ed011" x_b3_parentspanid:"-"
+’¢ø≈µœ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0í”¿…µœ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:49:55.027+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:58594" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"19066123-957b-46d1-5dcb-e6315a1b8456" response_time:0.007714128 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"4a20984bdd701445" x_b3_spanid:"4a20984bdd701445" x_b3_parentspanid:"-"
+≈Œ¿…µœ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0˚Ñî”µœ–±B°
+€{"@timestamp":"2018-11-02T08:49:55.055+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-4","level":"WARN","level_value":30000,"X-B3-TraceId":"54dc6afd144bba10","X-Span-Export":"false","X-B3-SpanId":"54dc6afd144bba10","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}˚Ñî”µœ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ñãÄ»µœ–±B°
+€{"@timestamp":"2018-11-02T08:49:55.032+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-7","level":"WARN","level_value":30000,"X-B3-TraceId":"4a20984bdd701445","X-Span-Export":"false","X-B3-SpanId":"4a20984bdd701445","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ñãÄ»µœ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0·ˆâ£»œ–±BÆ
+Òds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:50:00.035+0000] "GET /internal/connection-inventory/connections/offers/-/users/4a0ba01e/connectors/hue/keys/001788fffe2924b5 HTTP/1.1" 200 0 2503 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_181)" "10.114.48.141:59509" "10.110.140.61:61000" x_forwarded_for:"10.110.140.77, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"b85a3252-5ba7-498a-7de1-04a22b2ca992" response_time:0.019777986 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"7768e8ec2166ab9e" x_b3_spanid:"c9fb2abb82c235c1" x_b3_parentspanid:"22c2af468deb5fde"
+∆â£»œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Å†∏≤…œ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:50:00.351+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:59582" "10.110.140.29:61012" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"d1735e06-ce40-4e34-4dfc-7ee873280550" response_time:0.004328704 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"52f8a505fd353f97" x_b3_spanid:"52f8a505fd353f97" x_b3_parentspanid:"-"
+ãõ∏≤…œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0¸ÊÆü œ–±B∏
+˚ds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:50:00.554+0000] "PUT /internal/connection-inventory/connections/offers/ott/users/319347eb/connectors/lightify/keys/171773/devices HTTP/1.1" 200 1074 1866 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_181)" "10.114.48.141:59626" "10.110.140.112:61002" x_forwarded_for:"10.110.140.118, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"c214e603-1f43-4114-6a83-10784438d201" response_time:0.029888333 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"81f5c475b5a1428c" x_b3_spanid:"880a2a0ebdd11103" x_b3_parentspanid:"dfa63b0afe67f085"
+Ã‚Æü œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0•¬äÄ”œ–±BÆ
+Òds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:50:02.911+0000] "GET /internal/connection-inventory/connections/offers/-/users/319347eb/connectors/hue/keys/001788fffe10ccda HTTP/1.1" 200 0 2091 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_181)" "10.114.48.141:60026" "10.110.140.61:61000" x_forwarded_for:"10.110.140.77, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"1b63dd0c-de8d-46ad-5c16-f31a4262a60f" response_time:0.022833327 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"7768e8ec2166ab9e" x_b3_spanid:"9590d16294613249" x_b3_parentspanid:"22c2af468deb5fde"
+ïªäÄ”œ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Ã≠≤≤Ÿœ–±Bª
+˛ds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:50:04.618+0000] "PUT /internal/connection-inventory/connections/offers/ott/users/319347eb/connectors/hue/keys/001788fffe10ccda/devices HTTP/1.1" 200 1315 2109 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_181)" "10.114.48.141:60402" "10.110.140.29:61012" x_forwarded_for:"10.110.140.77, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"67fed194-2801-470a-595d-8f218ed4ede3" response_time:0.032083905 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"7768e8ec2166ab9e" x_b3_spanid:"a88740ada335490a" x_b3_parentspanid:"22c2af468deb5fde"
+Æ®≤≤Ÿœ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ÙÖì±Ìœ–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:50:10.008+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:61494" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"90806805-72cb-473e-72c1-6ea053d886fe" response_time:0.008005805 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"d73287cefcf7e4f9" x_b3_spanid:"d73287cefcf7e4f9" x_b3_parentspanid:"-"
+ÃÄì±Ìœ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ªí›ØÌœ–±B°
+€{"@timestamp":"2018-11-02T08:50:10.013+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-3","level":"WARN","level_value":30000,"X-B3-TraceId":"d73287cefcf7e4f9","X-Span-Export":"false","X-B3-SpanId":"d73287cefcf7e4f9","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ªí›ØÌœ–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0À¯ã›•––±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:50:25.131+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:64382" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"e6bb041b-d744-4a3c-6b91-f2293562b58c" response_time:0.010089039 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"0090af096da0c695" x_b3_spanid:"0090af096da0c695" x_b3_parentspanid:"-"
+ÑÙã›•––±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Í˙∆Á•––±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:50:25.154+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:64384" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"33f7f797-8a45-4552-67a0-7e50fd23d5d0" response_time:0.008278933 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"8a16dec6f5464f74" x_b3_spanid:"8a16dec6f5464f74" x_b3_parentspanid:"-"
+öÙ∆Á•––±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ˆıÑ•––±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:50:25.172+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:64390" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"067bd8e3-d044-480c-6b75-de04627b9fa8" response_time:0.008309947 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"c09a9f256b7dc260" x_b3_spanid:"c09a9f256b7dc260" x_b3_parentspanid:"-"
+ûÑ•––±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0πÆ…Ó•––±B°
+€{"@timestamp":"2018-11-02T08:50:25.177+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-9","level":"WARN","level_value":30000,"X-B3-TraceId":"c09a9f256b7dc260","X-Span-Export":"false","X-B3-SpanId":"c09a9f256b7dc260","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}πÆ…Ó•––±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0≥†ˇÂ•––±B°
+€{"@timestamp":"2018-11-02T08:50:25.159+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-4","level":"WARN","level_value":30000,"X-B3-TraceId":"8a16dec6f5464f74","X-Span-Export":"false","X-B3-SpanId":"8a16dec6f5464f74","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}≥†ˇÂ•––±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0˜·ˇ◊›––±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:50:40.155+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:51334" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"1123ef5f-9459-45c8-7acd-ec5420b232bf" response_time:0.007790746 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"000024d7ebeb9385" x_b3_spanid:"000024d7ebeb9385" x_b3_parentspanid:"-"
+ò⁄ˇ◊›––±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0¡ÄîÏ›––±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:50:40.196+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:51346" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"87e42c27-e402-4558-52dd-6a634de180f4" response_time:0.008836156 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"f7ce76dac2ccf9c5" x_b3_spanid:"f7ce76dac2ccf9c5" x_b3_parentspanid:"-"
+™˙ìÏ›––±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Ã±´®ﬁ––±B«
+äds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:50:40.326+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:51370" "10.110.140.112:61002" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"71c696ff-4528-46f4-4b08-202d36957560" response_time:0.005175877 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"3eead376c58ac4bc" x_b3_spanid:"3eead376c58ac4bc" x_b3_parentspanid:"-"
+Ò´´®ﬁ––±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0¨®£Ÿ›––±B°
+€{"@timestamp":"2018-11-02T08:50:40.165+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-6","level":"WARN","level_value":30000,"X-B3-TraceId":"787affdad88961a5","X-Span-Export":"false","X-B3-SpanId":"787affdad88961a5","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}¨®£Ÿ›––±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ˆõô¶ï—–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:50:55.081+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:53955" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"11cb0832-ff1f-40fd-7649-b022b8260bac" response_time:0.009480075 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"7aa35203cc8e7246" x_b3_spanid:"7aa35203cc8e7246" x_b3_parentspanid:"-"
+©óô¶ï—–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0‰áÖÆï—–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:50:55.098+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:53961" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"b844a530-2108-4350-78da-4f612ee52727" response_time:0.008696974 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"3544166781c13910" x_b3_spanid:"3544166781c13910" x_b3_parentspanid:"-"
+«ÇÖÆï—–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0÷≠®¥ï—–±B≈
+àds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:50:55.111+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:53966" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"1904434f-b2d2-43b0-7849-3b4f8e1daad1" response_time:0.00863786 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"1fef6f48c3162596" x_b3_spanid:"1fef6f48c3162596" x_b3_parentspanid:"-"
+õß®¥ï—–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ıÎ£≤ï—–±B°
+€{"@timestamp":"2018-11-02T08:50:55.116+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-5","level":"WARN","level_value":30000,"X-B3-TraceId":"1fef6f48c3162596","X-Span-Export":"false","X-B3-SpanId":"1fef6f48c3162596","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ıÎ£≤ï—–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0†±ó¨ï—–±B°
+€{"@timestamp":"2018-11-02T08:50:55.103+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-8","level":"WARN","level_value":30000,"X-B3-TraceId":"3544166781c13910","X-Span-Export":"false","X-B3-SpanId":"3544166781c13910","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}†±ó¨ï—–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Ä≥πÌ®—–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:51:00.334+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:54928" "10.110.140.61:61000" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"e372a53f-ebb4-45ed-69c8-4a65d7048be6" response_time:0.005625463 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"8b46e5f513090fd2" x_b3_spanid:"8b46e5f513090fd2" x_b3_parentspanid:"-"
+ÈΩ∏Ì®—–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0öö∑˛Ã—–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:51:10.031+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:56801" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"3975178a-f2b4-4800-6a41-cfff0c25e074" response_time:0.00853064 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"7c3f92735638793c" x_b3_spanid:"7c3f92735638793c" x_b3_parentspanid:"-"
+‚î∑˛Ã—–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Àù«ˇÃ—–±B¢
+‹{"@timestamp":"2018-11-02T08:51:10.042+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-10","level":"WARN","level_value":30000,"X-B3-TraceId":"0a4ee433210e9c05","X-Span-Export":"false","X-B3-SpanId":"0a4ee433210e9c05","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Àù«ˇÃ—–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ˆõ‘ÉÖ“–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:51:25.074+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:59592" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"edb89f00-c6eb-4fd5-44df-e11c974c2a95" response_time:0.008650977 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"ebe9808134521da5" x_b3_spanid:"ebe9808134521da5" x_b3_parentspanid:"-"
+ãñ‘ÉÖ“–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0√ÊâÇÖ“–±B°
+€{"@timestamp":"2018-11-02T08:51:25.079+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-9","level":"WARN","level_value":30000,"X-B3-TraceId":"ebe9808134521da5","X-Span-Export":"false","X-B3-SpanId":"ebe9808134521da5","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}√ÊâÇÖ“–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0¸ˇ¿Ôº“–±B°
+€{"@timestamp":"2018-11-02T08:51:40.073+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-3","level":"WARN","level_value":30000,"X-B3-TraceId":"fde3dd5354dd8c40","X-Span-Export":"false","X-B3-SpanId":"fde3dd5354dd8c40","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}¸ˇ¿Ôº“–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Ãç∞Õä”–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:52:00.918+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:50160" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"0afcc073-f800-4a92-6cf3-6065a70a4cb3" response_time:0.020730853 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"32a0f61ae2a024dc" x_b3_spanid:"32a0f61ae2a024dc" x_b3_parentspanid:"-"
+¢Ö∞Õä”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0¥Òí“ä”–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:52:00.925+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:50168" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"7d6eda7c-906b-420e-5b58-5909a06b2918" response_time:0.024151629 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"34168cc393a3c81d" x_b3_spanid:"34168cc393a3c81d" x_b3_parentspanid:"-"
+áÈí“ä”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0˝Ω∫Ÿä”–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:52:00.956+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:50179" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"845163e4-2102-47dd-6bae-b05630c5da8a" response_time:0.008957485 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"5deed6178bd40d0d" x_b3_spanid:"5deed6178bd40d0d" x_b3_parentspanid:"-"
+‚∏∫Ÿä”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Ûµ·œä”–±B°
+€{"@timestamp":"2018-11-02T08:52:00.944+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-3","level":"WARN","level_value":30000,"X-B3-TraceId":"34168cc393a3c81d","X-Span-Export":"false","X-B3-SpanId":"34168cc393a3c81d","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Ûµ·œä”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ã«Åÿä”–±B°
+€{"@timestamp":"2018-11-02T08:52:00.961+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-5","level":"WARN","level_value":30000,"X-B3-TraceId":"5deed6178bd40d0d","X-Span-Export":"false","X-B3-SpanId":"5deed6178bd40d0d","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ã«Åÿä”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0∏ç⁄ ¨”–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:52:10.053+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:51984" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"066527ca-3ce2-4a1c-6a7f-2340550d4c98" response_time:0.007756916 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"f5c2fe1ea044d89c" x_b3_spanid:"f5c2fe1ea044d89c" x_b3_parentspanid:"-"
+ïà⁄ ¨”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0ü‰ €¨”–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:52:10.086+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:51987" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"d815e8e9-fedc-49bc-766c-7b7cef8a988d" response_time:0.009355193 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"22ec296d5d2385ac" x_b3_spanid:"22ec296d5d2385ac" x_b3_parentspanid:"-"
+≠› €¨”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ÂÛî⁄¨”–±B°
+€{"@timestamp":"2018-11-02T08:52:10.093+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-4","level":"WARN","level_value":30000,"X-B3-TraceId":"22ec296d5d2385ac","X-Span-Export":"false","X-B3-SpanId":"22ec296d5d2385ac","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"01423c19-4025-4551-6d70-f452","@cf_instance_index":"2","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ÂÛî⁄¨”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB22jcfr
+diego_cellz$a73b3471-c477-44b3-9216-30b35cef9963Ç10.110.140.61ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0‡≤≈À¨”–±B°
+€{"@timestamp":"2018-11-02T08:52:10.062+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-6","level":"WARN","level_value":30000,"X-B3-TraceId":"99b64757c2b2e947","X-Span-Export":"false","X-B3-SpanId":"99b64757c2b2e947","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}‡≤≈À¨”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Ãı∆∆‰”–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:52:25.075+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:54647" "10.110.140.112:61002" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"d5769722-a6f7-4b5a-4b67-eece6244f923" response_time:0.008925267 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"969a2da0379c02d8" x_b3_spanid:"969a2da0379c02d8" x_b3_parentspanid:"-"
+ÊÓ∆∆‰”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0—˚ú”‰”–±B≈
+àds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:52:25.102+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:54654" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"491cdbee-fa54-430b-6b5a-034fe350a4bc" response_time:0.00865534 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"bb018d40c63a6568" x_b3_spanid:"bb018d40c63a6568" x_b3_parentspanid:"-"
+¨¸õ”‰”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0Ò›— ‰”–±B°
+€{"@timestamp":"2018-11-02T08:52:25.093+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-7","level":"WARN","level_value":30000,"X-B3-TraceId":"0e2a9ed95d8e8a2c","X-Span-Export":"false","X-B3-SpanId":"0e2a9ed95d8e8a2c","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}Ò›— ‰”–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0æÛı“ú‘–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:52:40.133+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:57875" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"c3f344e1-1977-4dd4-5f69-2cfbab1c4df1" response_time:0.009022476 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"bf2ad4b43aa4449c" x_b3_spanid:"bf2ad4b43aa4449c" x_b3_parentspanid:"-"
+ˇÌı“ú‘–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0Õ˝˚´ù‘–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:52:40.324+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:57919" "10.110.140.29:61012" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"f73fa8bc-d0f8-48dc-4468-2a460e6e9692" response_time:0.005394511 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"e4e1d1c556845fd1" x_b3_spanid:"e4e1d1c556845fd1" x_b3_parentspanid:"-"
+„¯˚´ù‘–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ıÒé—ú‘–±B°
+€{"@timestamp":"2018-11-02T08:52:40.139+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-1","level":"WARN","level_value":30000,"X-B3-TraceId":"bf2ad4b43aa4449c","X-Span-Export":"false","X-B3-SpanId":"bf2ad4b43aa4449c","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ıÒé—ú‘–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0‹„°Ø‘‘–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:52:55.092+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:60578" "10.110.140.29:61012" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"a461401c-418f-46d0-69d2-7e3d61764e03" response_time:0.008228078 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"1" x_b3_traceid:"631bd16f8459fa7c" x_b3_spanid:"631bd16f8459fa7c" x_b3_parentspanid:"-"
+Ÿﬁ°Ø‘‘–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0„ˇÙΩ‘‘–±B∆
+âds-connection-inventory-int.apps.bigdata.intraorange - [2018-11-02T08:52:55.122+0000] "GET /manage/prometheus HTTP/1.1" 404 0 4726 "-" "Apache-HttpClient/4.5.6 (Java/1.8.0_181)" "10.114.48.141:60590" "10.110.140.61:61000" x_forwarded_for:"10.110.140.47, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"1171b6c6-a1a1-4a9a-681c-61c99a9a1130" response_time:0.009182129 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"2" x_b3_traceid:"e424c36e31a8704b" x_b3_spanid:"e424c36e31a8704b" x_b3_parentspanid:"-"
+Ä˚ÙΩ‘‘–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+rep0ïÂ„≠‘‘–±B°
+€{"@timestamp":"2018-11-02T08:52:55.097+00:00","@version":1,"message":"No mapping found for HTTP request with URI [/manage/prometheus] in DispatcherServlet with name 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.PageNotFound","thread_name":"http-nio-8080-exec-2","level":"WARN","level_value":30000,"X-B3-TraceId":"631bd16f8459fa7c","X-Span-Export":"false","X-B3-SpanId":"631bd16f8459fa7c","@app":"connection-inventory","@type":"java","@cf_space_id":"90a62cdb-acde-429d-873a-9a5735d5b511","@cf_application_id":"1db8b073-15db-4610-b81b-ab16db5f93f1","@cf_space_name":"Integration","@cf_instance_id":"283ba2f5-d179-4542-6a91-97ff","@cf_instance_index":"1","@cf_app_version":"3b8e2ec9-c389-4040-ad9d-464c4ecd912e"}ïÂ„≠‘‘–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*APP/PROC/WEB21jcfr
+diego_cellz$1c213087-e7d5-4e48-93d9-75359dded5c7Ç10.110.140.29ä1
+	source_id$1db8b073-15db-4610-b81b-ab16db5f93f1
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc
+
+
+gorouter0√œ≥ãË‘–±B«
+äds-connection-inventory-int.apps.bigdata.intraorange:443 - [2018-11-02T08:53:00.389+0000] "GET /manage/health HTTP/1.1" 200 0 1046 "-" "Apache-HttpClient/4.5.5 (Java/1.8.0_172)" "10.114.48.141:61685" "10.110.140.112:61002" x_forwarded_for:"10.110.140.89, 10.114.48.141" x_forwarded_proto:"https" vcap_request_id:"db250eb9-2823-462a-6dff-4e0f689b71bb" response_time:0.004180786 app_id:"1db8b073-15db-4610-b81b-ab16db5f93f1" app_index:"0" x_b3_traceid:"55b3c4ce0740aad8" x_b3_spanid:"55b3c4ce0740aad8" x_b3_parentspanid:"-"
+◊…≥ãË‘–±"$1db8b073-15db-4610-b81b-ab16db5f93f1*RTR20jcfrrouterz$2299daf7-5eb5-4592-8447-ee4e8f643550Ç10.110.140.15
+--d661b2c1426a3abcf1c0524d7fdbc774c42a767bdd6702141702d16047bc--
