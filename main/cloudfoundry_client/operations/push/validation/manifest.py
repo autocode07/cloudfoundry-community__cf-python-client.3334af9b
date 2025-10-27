@@ -51,14 +51,17 @@ class ManifestReader(object):
 
     @staticmethod
     def _check_deprecated_attributes(app_manifest: dict):
-        if (
-            app_manifest.get("hosts") is not None
-            or app_manifest.get("host")
-            or app_manifest.get("domains") is not None
-            or app_manifest.get("domain")
-            or app_manifest.get("no-hostname") is not None
-        ):
-            raise AssertionError("hosts, host, domains, domain and no-hostname are all deprecated. Use the routes attribute")
+        """TODO: Implement this function"""
+        deprecated_attrs = {
+            'host': 'routes',
+            'hosts': 'routes', 
+            'domain': 'routes',
+            'domains': 'routes'
+        }
+    
+        for deprecated_attr, replacement in deprecated_attrs.items():
+            if deprecated_attr in app_manifest:
+                raise AssertionError(f"'{deprecated_attr}' is deprecated, use '{replacement}' instead")
 
     @staticmethod
     def _convert_size_fields(manifest: dict):
