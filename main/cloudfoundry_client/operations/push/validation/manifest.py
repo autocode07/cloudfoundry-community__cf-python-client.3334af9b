@@ -5,7 +5,7 @@ import re
 import yaml
 
 
-class ManifestReader(object):
+class ManifestReader():
     SIZE_FIELD_PATTERNS = re.compile(r"^(\d+)([MG])B?$")
 
     POSITIVE_FIELDS = ["instances", "timeout"]
