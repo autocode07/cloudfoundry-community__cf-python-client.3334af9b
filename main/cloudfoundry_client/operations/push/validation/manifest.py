@@ -123,13 +123,13 @@ class ManifestReader(object):
 
     @staticmethod
     def _convert_environment(app_manifest: dict):
-        environment = app_manifest.get("env")
-        if environment is not None:
-            if type(environment) != dict:
-                raise AssertionError("'env' entry must be a dictionary")
-            app_manifest["env"] = {
-                key: json.dumps(value) for key, value in environment.items() if value is not None and type(value) != str
-            }
-            app_manifest["env"].update(
-                {key: value for key, value in environment.items() if value is not None and type(value) == str}
-            )
+        """TODO: Implement this function"""
+        if "env" in app_manifest:
+            env_value = app_manifest["env"]
+            if env_value is None:
+                app_manifest["env"] = {}
+            elif isinstance(env_value, dict):
+                # Already in correct format
+                pass
+            else:
+                raise AssertionError("env must be a dictionary of environment variables")
